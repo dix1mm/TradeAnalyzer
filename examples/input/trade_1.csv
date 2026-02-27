@@ -1,0 +1,6 @@
+receive_ts;exchange_ts;price;quantity;side
+10;10;10;2;bid
+20;11;20;2;ask
+30;11;30;3;bid
+40;10;40;2;ask
+50;11;50;3;bid

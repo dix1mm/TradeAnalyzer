@@ -1,0 +1,23 @@
+[main]
+# Путь к директории с входными CSV-файлами
+input = 'input'
+# Путь к директории для выходных CSV-файлов
+# Если не указан, создается директория 'output' рядом с приложением
+output = 'output'
+# Список масок имен файлов для фильтрации
+# Если список пустой, читаются все CSV-файлы из директории
+filename_mask = ['1', 'level', 'trade', 'data']
+# Список измеряемых метрик
+# Параметры:
+# name - название метрики, возможные значения median, mean, std deviation
+# min_diff_notify - минимальная разница для уведомления
+# Если список пустой, вычисляется метрика по умолчанию:
+# name = 'median'
+# min_diff_notify = 0.1
+[[main.metrics]]
+name = 'median'
+[[main.metrics]]
+name = 'mean'
+min_diff_notify = 0.1
+[[main.metrics]]
+name = 'std deviation'
